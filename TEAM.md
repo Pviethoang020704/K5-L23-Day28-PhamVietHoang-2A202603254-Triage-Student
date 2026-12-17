@@ -1,12 +1,11 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: Phạm Việt Hoàng
+- Mã nhóm dùng cho evalkit và giao diện: PVH-2A202603254
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
-
+| Phạm Việt Hoàng | 2A202603254 | P1, P2, P3, P4, P5 | Toàn bộ T1–T6 |
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
 | P1 | Trưởng đánh giá | T2–T3 (10–45′) | Chạy `evalkit`, giữ `metrics_repro.md` và `slices.md`; mọi số đều có tử số và mẫu số |
